@@ -1,0 +1,6 @@
+{
+  "name": "Sentinel Audit",
+  "description": "Defensive security audit and real-time threat intelligence dashboard integrating live CISA KEV, NVD, OSV, Abuse.ch, MISP, CrowdStrike, and Discord webhooks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
